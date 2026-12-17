@@ -1,0 +1,19 @@
+# 환경 변수 및 보안 키 (.env 제외 필수)
+.env
+.env.*
+*.env
+
+# Python 캐시 및 가상환경
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Git 및 IDE 설정
+.git/
+.gitignore
+.vscode/
+.idea/
